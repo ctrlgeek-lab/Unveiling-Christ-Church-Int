@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-29T23:40:59.381Z",
+  "syncedAt": "2026-12-06T23:53:26.142Z",
   "source": {
     "mode": "public-rss",
     "channelId": "UCM_CWE7oAziNuzpMM5-trhw",
@@ -11,7 +11,7 @@
       "title": "He Who Raised Christ From The Dead Dwells In You | Pastor Maurice Sunday Ministration.",
       "publishedAt": "2026-10-15T13:30:09.000Z",
       "duration": "",
-      "views": "41596",
+      "views": "41605",
       "thumbnail": "/youtube/sermons/QJ_-eGQUcLk.jpg"
     },
     {
@@ -19,7 +19,7 @@
       "title": "Have You Forgotten How Deeply God Loves You PART 1 | This Truth Will Change Your Life | Pst Maurice",
       "publishedAt": "2026-08-07T11:24:43.000Z",
       "duration": "",
-      "views": "5196",
+      "views": "5200",
       "thumbnail": "/youtube/sermons/Q9IOssdQCt8.jpg"
     },
     {
@@ -35,7 +35,7 @@
       "title": "Have You Forgotten How Deeply God Loves You -Part 2 | This Truth Will Change Your Life -Pst Maurice",
       "publishedAt": "2026-08-10T10:34:01.000Z",
       "duration": "",
-      "views": "1680",
+      "views": "1681",
       "thumbnail": "/youtube/sermons/UdWPCcRR_sk.jpg"
     },
     {
@@ -59,8 +59,16 @@
       "title": "WHEN YOU CLIMB IN FAITH, GOD PROVIDES || Grace & Faith Teaching || Pst Maurice #completelygracefied",
       "publishedAt": "2026-05-08T07:56:24.000Z",
       "duration": "",
-      "views": "105",
+      "views": "106",
       "thumbnail": "/youtube/sermons/ox988VVjrhk.jpg"
+    },
+    {
+      "id": "OXaDWCLGy3o",
+      "title": "FAITH IS TRUST] | Grace & Faith is Compatible – UCC",
+      "publishedAt": "2026-02-07T06:53:41.000Z",
+      "duration": "",
+      "views": "75",
+      "thumbnail": "/youtube/sermons/OXaDWCLGy3o.jpg"
     },
     {
       "id": "uAPc3zbCAgk",
@@ -69,14 +77,6 @@
       "duration": "",
       "views": "72",
       "thumbnail": "/youtube/sermons/uAPc3zbCAgk.jpg"
-    },
-    {
-      "id": "OXaDWCLGy3o",
-      "title": "FAITH IS TRUST] | Grace & Faith is Compatible – UCC",
-      "publishedAt": "2026-02-07T06:53:41.000Z",
-      "duration": "",
-      "views": "74",
-      "thumbnail": "/youtube/sermons/OXaDWCLGy3o.jpg"
     },
     {
       "id": "539AGOflqlE",
@@ -113,31 +113,101 @@
   ],
   "streams": [
     {
+      "id": "fIyQWY3stKk",
+      "title": "🔥🔥🔥UCC LIFE IN CHRIST CRUSADE FINAL DAY 🔴 , pst Ameso, Pst Wahome ,Pst George #revival",
+      "publishedAt": "2026-12-06T19:37:58.000Z",
+      "views": "211",
+      "thumbnail": "/youtube/streams/fIyQWY3stKk.jpg"
+    },
+    {
+      "id": "BFPBHZq_nM0",
+      "title": "SUNDAY SERVICE LIVE🔴with BSP MWALE 6th DEC 2026 #preaching #powerful #revival #worship #praise #ucc",
+      "publishedAt": "2026-12-06T10:59:19.000Z",
+      "views": "137",
+      "thumbnail": "/youtube/streams/BFPBHZq_nM0.jpg"
+    },
+    {
+      "id": "p8y5Mdt4hgg",
+      "title": "🔥🔥🔥UCC LIFE IN CHRIST CRUSADE DAY 5 🔴 Ft Bildard Ogweno , pst Ameso, Pst Wahome ,Pst George #revival",
+      "publishedAt": "2026-12-05T22:19:00.000Z",
+      "views": "311",
+      "thumbnail": "/youtube/streams/p8y5Mdt4hgg.jpg"
+    },
+    {
+      "id": "Q2-f1n-QPp8",
+      "title": "WOMEN CONFERENCE 2026 DAY 3 Live with Bsp Mwale #powerful #worship #preaching #teaching",
+      "publishedAt": "2026-12-05T20:53:49.000Z",
+      "views": "141",
+      "thumbnail": "/youtube/streams/Q2-f1n-QPp8.jpg"
+    },
+    {
+      "id": "fnr7xN811HM",
+      "title": "UCC LIFE IN CHRIST CRUSADE DAY 4 Ft Bildard Ogweno , pst Ameso, Pst Wahome ,Pst George #revival",
+      "publishedAt": "2026-12-04T19:35:17.000Z",
+      "views": "408",
+      "thumbnail": "/youtube/streams/fnr7xN811HM.jpg"
+    },
+    {
+      "id": "sPDsWpJrtPw",
+      "title": "WOMEN CONFERENCE 2026 DAY 2 Live with Bsp Mwale #powerful #worship #preaching #teaching",
+      "publishedAt": "2026-12-04T11:58:07.000Z",
+      "views": "238",
+      "thumbnail": "/youtube/streams/sPDsWpJrtPw.jpg"
+    },
+    {
+      "id": "CKVYUMqWZBo",
+      "title": "UCC LIFE IN CHRIST CRUSADE DAY 3 Ft Bildard Ogweno , pst Ameso, Pst Wahome ,Pst George #revival",
+      "publishedAt": "2026-12-03T19:52:11.000Z",
+      "views": "332",
+      "thumbnail": "/youtube/streams/CKVYUMqWZBo.jpg"
+    },
+    {
+      "id": "YuKO9erSelU",
+      "title": "WOMEN CONFERENCE 2026 Live with Bsp Mwale #powerful #worship #preaching #teaching",
+      "publishedAt": "2026-12-03T11:38:28.000Z",
+      "views": "333",
+      "thumbnail": "/youtube/streams/YuKO9erSelU.jpg"
+    },
+    {
+      "id": "j4v4pXlT92w",
+      "title": "UCC LIFE IN CHRIST CRUSADE DAY 2 Ft Bildard Ogweno , pst Ameso, Pst Wahome ,Pst George #revival",
+      "publishedAt": "2026-12-02T19:11:56.000Z",
+      "views": "389",
+      "thumbnail": "/youtube/streams/j4v4pXlT92w.jpg"
+    },
+    {
+      "id": "iCNVktUPBX4",
+      "title": "UCC LIFE IN CHRIST CRUSADE DAY 1 Ft Bildard Ogweno , pst Ameso, Pst Wahome ,Pst George #revival",
+      "publishedAt": "2026-12-01T18:41:57.000Z",
+      "views": "511",
+      "thumbnail": "/youtube/streams/iCNVktUPBX4.jpg"
+    },
+    {
       "id": "t0GbO4SkBlE",
       "title": "SUNDAY SERVICE LIVE 🔴29TH NOV 2026",
       "publishedAt": "2026-11-29T10:38:35.000Z",
-      "views": "179",
+      "views": "294",
       "thumbnail": "/youtube/streams/t0GbO4SkBlE.jpg"
     },
     {
       "id": "GKocZ1jsGN0",
       "title": "WEDDING CEREMONY",
       "publishedAt": "2026-11-28T20:36:08.000Z",
-      "views": "266",
+      "views": "380",
       "thumbnail": "/youtube/streams/GKocZ1jsGN0.jpg"
     },
     {
       "id": "MESg9GdFiWc",
       "title": "WEDDING CEREMONY",
       "publishedAt": "2026-11-28T20:08:41.000Z",
-      "views": "221",
+      "views": "293",
       "thumbnail": "/youtube/streams/MESg9GdFiWc.jpg"
     },
     {
       "id": "FZcPvyzqDFs",
       "title": "WEDDING CEREMONY",
       "publishedAt": "2026-11-28T08:55:38.000Z",
-      "views": "120",
+      "views": "150",
       "thumbnail": "/youtube/streams/FZcPvyzqDFs.jpg"
     },
     {
@@ -251,76 +321,6 @@
       "publishedAt": "2026-10-03T22:29:22.000Z",
       "views": "223",
       "thumbnail": "/youtube/streams/t-5xAym8RK8.jpg"
-    },
-    {
-      "id": "u_WmHuqdk6s",
-      "title": "KAJIMO NIGHT REVIVAL DAY 3 Live from Kajimo, Homabay || City of gladness",
-      "publishedAt": "2026-10-03T19:42:53.000Z",
-      "views": "87",
-      "thumbnail": "/youtube/streams/u_WmHuqdk6s.jpg"
-    },
-    {
-      "id": "Lp11gAA-Lkc",
-      "title": "KAJIMO NIGHT REVIVAL DAY 3 Live from Kajimo, Homabay || City of gladness",
-      "publishedAt": "2026-10-03T19:29:38.000Z",
-      "views": "124",
-      "thumbnail": "/youtube/streams/Lp11gAA-Lkc.jpg"
-    },
-    {
-      "id": "0IaU6DT8a2s",
-      "title": "KAJIMO CRUSADE DAY 3 Live fro Kajimo, Homabay || City of gladness",
-      "publishedAt": "2026-10-03T10:52:26.000Z",
-      "views": "295",
-      "thumbnail": "/youtube/streams/0IaU6DT8a2s.jpg"
-    },
-    {
-      "id": "Z0G9wrwWOMs",
-      "title": "KAJIMO CRUSADE NIGHT REVIVAL DAY 2 Live fro Kajimo, Homabay || City of gladness",
-      "publishedAt": "2026-10-03T08:20:20.000Z",
-      "views": "157",
-      "thumbnail": "/youtube/streams/Z0G9wrwWOMs.jpg"
-    },
-    {
-      "id": "HBS8pANPKD8",
-      "title": "KAJIMO CRUSADE DAY 2 Live fro Kajimo, Homabay || City of gladness",
-      "publishedAt": "2026-10-03T04:05:51.000Z",
-      "views": "362",
-      "thumbnail": "/youtube/streams/HBS8pANPKD8.jpg"
-    },
-    {
-      "id": "GUuT_nCefuc",
-      "title": "SUNDAY SERVICE LIVE🔴 27/9/2026 || City of gladness",
-      "publishedAt": "2026-09-27T20:34:55.000Z",
-      "views": "210",
-      "thumbnail": "/youtube/streams/GUuT_nCefuc.jpg"
-    },
-    {
-      "id": "oNIV5wbSrwg",
-      "title": "SUNDAY SERVICE LIVE🔴 27/9/2026 || City of gladness",
-      "publishedAt": "2026-09-27T10:18:14.000Z",
-      "views": "109",
-      "thumbnail": "/youtube/streams/oNIV5wbSrwg.jpg"
-    },
-    {
-      "id": "Xc-ccPGBjUk",
-      "title": "SUNDAY SERVICE LIVE🔴 20/9/2026 || City of gladness",
-      "publishedAt": "2026-09-20T10:20:54.000Z",
-      "views": "318",
-      "thumbnail": "/youtube/streams/Xc-ccPGBjUk.jpg"
-    },
-    {
-      "id": "ymIe5bqFO80",
-      "title": "SUNDAY SERVICE LIVE🔴 2nd SESSION 13/9/2026 || City of gladness",
-      "publishedAt": "2026-09-13T22:23:35.000Z",
-      "views": "129",
-      "thumbnail": "/youtube/streams/ymIe5bqFO80.jpg"
-    },
-    {
-      "id": "0J3H1v18u8s",
-      "title": "SUNDAY SERVICE LIVE🔴 2nd SESSION 13/9/2026 || City of gladness",
-      "publishedAt": "2026-09-13T20:38:45.000Z",
-      "views": "52",
-      "thumbnail": "/youtube/streams/0J3H1v18u8s.jpg"
     }
   ]
 }
