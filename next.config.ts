@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   experimental: {
     turbopackPluginRuntimeStrategy: "forceWorkerThreads",
+    agentUpgrade: "security",
   },
   images: {
     // Only used if a thumbnail cannot be downloaded during the weekly sync.

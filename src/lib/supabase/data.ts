@@ -35,7 +35,7 @@ export const fallbackEvents: EventItem[] = [
     registration_url: "/visit",
     is_featured: true,
     status: "upcoming",
-    created_at: new Date().toISOString(),
+    created_at: "2026-11-01T00:00:00.000Z",
   },
   {
     id: "event-2",
@@ -51,7 +51,7 @@ export const fallbackEvents: EventItem[] = [
     registration_url: "/visit",
     is_featured: true,
     status: "upcoming",
-    created_at: new Date().toISOString(),
+    created_at: "2026-11-01T00:00:00.000Z",
   },
   {
     id: "event-3",
@@ -67,7 +67,7 @@ export const fallbackEvents: EventItem[] = [
     registration_url: "/visit",
     is_featured: false,
     status: "upcoming",
-    created_at: new Date().toISOString(),
+    created_at: "2026-11-01T00:00:00.000Z",
   },
 ];
 
